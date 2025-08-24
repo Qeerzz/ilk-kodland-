@@ -10,4 +10,4 @@ if word in meme_dict.keys():
     print(meme_dict[word])
 else:
     # Kelime eşleşmiyorsa ne yapmalıyız?
-    print("böyle bi kelime yok tekrar deneeeee")
+    print("böyle bi kelime yok tekrar deneeeee, örn:LOL,CRINGE")
